@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "eY80Fuo3LyeENSOMb8EJX"
+uri = "file://chart15.png"
+type = "image"
+title = "График 15 — Статус IP-адресов"
